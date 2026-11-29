@@ -25,6 +25,7 @@ JavaScript technologies.
 
 </h4>
 
+---
 
 <p align="center">
 
