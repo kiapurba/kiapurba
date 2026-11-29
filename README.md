@@ -95,7 +95,7 @@ JavaScript technologies.
 
 ## 🚀 Recent Projects
 
-### 🛒 K-Tech --- Tech Hunting Platform
+###  K-Tech --- Tech Hunting Platform
 
 - Product submission and management
 - Moderator approval/rejection workflow
@@ -106,7 +106,7 @@ Live : <https://k-web-tec.web.app>
 
 ---
 
-### 🇧🇩 Shadin-Bangla 2.0
+###  Shadin-Bangla 2.0
 
 - Digital memorial platform
 - Responsive UI with Next.js and Tailwind CSS
@@ -124,7 +124,7 @@ Live : <https://shadin-bangla-2-0.web.app>
 
 ---
 
-### 🇵🇸 Free Palestine BD
+###  Free Palestine BD
 
 - Awareness platform with responsive interface.
 - providing real-time news, updates, and resources in solidarity with Palestine.
