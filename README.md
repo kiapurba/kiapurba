@@ -84,6 +84,8 @@ JavaScript technologies.
 
 </p>
 
+---
+
 ### Tools
 
 <p>
