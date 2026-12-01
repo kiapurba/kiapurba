@@ -152,6 +152,9 @@ Live: <https://kiapurba.vercel.app>
 <p align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=kiapurba&show_icons=true&theme=transparent&hide_border=true"/>
+
+---
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiapurba&layout=compact&theme=transparent&hide_border=true"/>
 <img src="https://streak-stats.demolab.com?user=kiapurba&theme=transparent&hide_border=true"/>
 
