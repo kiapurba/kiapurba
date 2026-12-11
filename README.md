@@ -1,7 +1,7 @@
 ---
 
 <p align="center">
-<img src="./images/coverp.png" width="100%" alt="Banner"/>
+<img src="./Images/coverp.png" width="100%" alt="Banner"/>
 </p>
 
 ---
