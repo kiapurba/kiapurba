@@ -51,6 +51,17 @@ JavaScript technologies.
     </a>
 
 </p>
+-----------
+
+
+
+***<p align="center">
+[<img height="55" src="./Images/port.png">](https://web.programming-hero.com)
+[<img height="55" src="./Images/coverp.png">](https://www.facebook.com/programmingherowebcourse)
+[<img height="55" src="./Images/coverp.png">](https://www.linkedin.com/company/programminghero/mycompany/) 
+[<img height="55" src="./Images/coverp.png">](https://www.linkedin.com/company/programminghero/mycompany/) 
+</p>***
+
 
 -----------
 
