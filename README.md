@@ -56,8 +56,8 @@ JavaScript technologies.
 
 
 ***<p align="center">
-[<img height="55" src="./Images/port.png">](https://web.programming-hero.com)
-[<img height="55" src="./Images/coverp.png">](https://www.facebook.com/programmingherowebcourse)
+[<img height="55" src="./Images/port.png">]([https://web.programming-hero.com](https://kiapurba.vercel.app/))
+[<img height="55" src="./Images/fb.png">](https://facebook.com/kamrul.islam.apurba)
 [<img height="55" src="./Images/coverp.png">](https://www.linkedin.com/company/programminghero/mycompany/) 
 [<img height="55" src="./Images/coverp.png">](https://www.linkedin.com/company/programminghero/mycompany/) 
 </p>***
