@@ -112,11 +112,6 @@ JavaScript technologies.
 
 
 
-
-
-
-
-
 ---
 
 ### Backend & Database
