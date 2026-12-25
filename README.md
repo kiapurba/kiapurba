@@ -105,9 +105,6 @@ JavaScript technologies.
 
 
 
-
-
-
 ---
 
 ### Backend & Database
