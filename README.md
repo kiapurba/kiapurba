@@ -96,10 +96,6 @@ JavaScript technologies.
 
 
 
-
-
-
-
 ---
 
 ### Backend & Database
