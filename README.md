@@ -140,8 +140,6 @@ Live : <https://shadin-bangla-2-0.web.app>
 
 
 
-
-
 ###  Free Palestine BD
 
 - Awareness platform with responsive interface.
